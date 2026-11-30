@@ -1,493 +1,7 @@
 [
   {
-    "date": "2026-11-01T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KIEFER",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/2e855d1ff59a32d453ef8732a8ee1ea6.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kiefer/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "odol ONE-MAN LIVE 2026 at COTTON CLUB",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/8174f480cf9636f4e4be994c1a97a415.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/odol-261101/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-02T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KIEFER",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/2e855d1ff59a32d453ef8732a8ee1ea6.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kiefer/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "Kazuki Kosakai Sing,Sing,Sing & Talk!! ～70years / 70minutes～",
-      "time": "1st: 5:00pm / 2nd: 8:00pm",
-      "img": "images/b87be1f0b397f9542e6f8ab3929b6546.jpg",
-      "url": "https://cottonclubjapan.co.jp/jp/sp/artists/kosakaikazuki-261102/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-03T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KIEFER",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/2e855d1ff59a32d453ef8732a8ee1ea6.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kiefer/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "Kazuki Kosakai Sing,Sing,Sing & Talk!! ～70years / 70minutes～",
-      "time": "1st: 2:00pm / 2nd: 5:00pm",
-      "img": "images/b87be1f0b397f9542e6f8ab3929b6546.jpg",
-      "url": "https://cottonclubjapan.co.jp/jp/sp/artists/kosakaikazuki-261102/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-04T00:00:00.000Z",
-    "bluenote": {
-      "artist": "AZIZA featuring DAVE HOLLAND, CHRIS POTTER, LIONEL LOUEKE & ERIC HARLAND",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/65bb27d405f2de618610b8989a36f994.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/dave-holland/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "松崎しげる 喜寿77 LIVE ～生涯現役～",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/f484e75563158844c154ad0e8e5be844.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/shigeru-matsuzaki-261104/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-05T00:00:00.000Z",
-    "bluenote": {
-      "artist": "AZIZA featuring DAVE HOLLAND, CHRIS POTTER, LIONEL LOUEKE & ERIC HARLAND",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/65bb27d405f2de618610b8989a36f994.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/dave-holland/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": null
-  },
-  {
-    "date": "2026-11-06T00:00:00.000Z",
-    "bluenote": {
-      "artist": "AZIZA featuring DAVE HOLLAND, CHRIS POTTER, LIONEL LOUEKE & ERIC HARLAND",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/65bb27d405f2de618610b8989a36f994.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/dave-holland/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "ANATOLE MUSTER",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/cad54f478c0e34a06b13247af8136dca.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/anatole-muster-261106/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-07T00:00:00.000Z",
-    "bluenote": {
-      "artist": "MIKA NAKASHIMA LIVE at BLUE NOTE TOKYO 2026",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/daca55054deadc4305eef83ba2f17f53.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/mika-nakashima/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "ANATOLE MUSTER",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/cad54f478c0e34a06b13247af8136dca.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/anatole-muster-261106/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-08T00:00:00.000Z",
-    "bluenote": {
-      "artist": "MIKA NAKASHIMA LIVE at BLUE NOTE TOKYO 2026",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/daca55054deadc4305eef83ba2f17f53.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/mika-nakashima/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "福井晶一 デビュー30周年記念コンサート～Curtain Never Falls～",
-      "time": "1st: 3:30pm / 2nd: 7:00pm",
-      "img": "images/466cb3f794922965a2d5dbb0ca4cc5f4.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/shoichi-fukui-261108/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-09T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KEIKO LEE BAND",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/c89dd34f8c55af08b2590cb405a24d2c.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/keiko-lee/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": null
-  },
-  {
-    "date": "2026-11-10T00:00:00.000Z",
-    "bluenote": {
-      "artist": "THEO KATZMAN (of VULFPECK) solo",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/5670e2b4577f88ab528d4d78f966e8bb.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/theo-katzman/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "古舘と客人と vol.41 古舘伊知郎 有働由美子",
-      "time": "1st: 8:00pm",
-      "img": "images/7fefd3788f0ae29ee95015356854b23c.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ichiro-furutachi-261110/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-11T00:00:00.000Z",
-    "bluenote": {
-      "artist": "THEO KATZMAN (of VULFPECK) solo",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/5670e2b4577f88ab528d4d78f966e8bb.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/theo-katzman/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "LA RESERVE ASIA TOUR 2026 : MARIA KIM, LUCY YEGHIAZARYAN & CAITY GYORGY",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/ba23341bbc613c59e7a75dfd1699ed4f.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/la-reserve-asiatour-20261111/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-12T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/cb728a92509295103dcf53c30d5a5199.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "BENNY GREEN - piano solo -",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/acb8f967795c278e9420c661c4e8129d.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/benny-green-261112/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-13T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/cb728a92509295103dcf53c30d5a5199.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "BENNY GREEN TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/722411d3ee184b4cbc2b05badaf120c6.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/benny-green-trio-261113/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-14T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/cb728a92509295103dcf53c30d5a5199.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "BENNY GREEN TRIO",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/722411d3ee184b4cbc2b05badaf120c6.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/benny-green-trio-261113/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-15T00:00:00.000Z",
-    "bluenote": {
-      "artist": "VENNA",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/a784bbb8d584df0190f414400d7c09e9.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/venna/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "BENNY GREEN TRIO",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/722411d3ee184b4cbc2b05badaf120c6.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/benny-green-trio-261113/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-16T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/cff9f6c43bf0c2292bd428b64731aaff.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "RICHARD GALLIANO NEW VIAGGIO TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/902bcb5f081fed3d9d5739ceec5e1372.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/richard-galliano-261116/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-17T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/cff9f6c43bf0c2292bd428b64731aaff.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "RICHARD GALLIANO NEW VIAGGIO TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/902bcb5f081fed3d9d5739ceec5e1372.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/richard-galliano-261116/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-18T00:00:00.000Z",
-    "bluenote": {
-      "artist": "JUJU JAZZ LIVE 2026 EVERYTHING IS DELICIOUS IN AUTUMN!!",
-      "time": "1st: 5:30pm / 2nd: 8:30pm",
-      "img": "images/cff9f6c43bf0c2292bd428b64731aaff.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/juju/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "CARLOS TOSHIKI 40th ANNIVERSARY LIVE TOUR 2026",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/223633c713fe678aad5103694aae1dc9.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/carlos-toshiki-261118/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-19T00:00:00.000Z",
-    "bluenote": null,
-    "billboard": null,
-    "cotton": {
-      "artist": "CARLOS TOSHIKI 40th ANNIVERSARY LIVE TOUR 2026",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/223633c713fe678aad5103694aae1dc9.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/carlos-toshiki-261118/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-20T00:00:00.000Z",
-    "bluenote": {
-      "artist": "PACIFIC JAZZ ORCHESTRA directed by CHRIS WALDEN",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/6388c765523cf303ab3186175d786afe.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/pacific-jazz-orchestra/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/41a388abf51a217d6c59223183df58b0.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/kenny-barron-trio-261120/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-21T00:00:00.000Z",
-    "bluenote": {
-      "artist": "PACIFIC JAZZ ORCHESTRA directed by CHRIS WALDEN",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/6388c765523cf303ab3186175d786afe.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/pacific-jazz-orchestra/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/41a388abf51a217d6c59223183df58b0.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/kenny-barron-trio-261120/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-22T00:00:00.000Z",
-    "bluenote": {
-      "artist": "PACIFIC JAZZ ORCHESTRA directed by CHRIS WALDEN",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/6388c765523cf303ab3186175d786afe.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/pacific-jazz-orchestra/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/41a388abf51a217d6c59223183df58b0.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/kenny-barron-trio-261120/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-23T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/2ff7b104dc100f40ca82e1ada924dc64.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kenny-barron/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "MAKOTO TSUBASA BIRTHDAY LIVE 2026",
-      "time": "1st: 4:00pm / 2nd: 7:00pm",
-      "img": "images/f73b81da1d70cfe51a5739f1be32a80c.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/tsubasa-makoto-261123/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-24T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/2ff7b104dc100f40ca82e1ada924dc64.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kenny-barron/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "MAKOTO TSUBASA BIRTHDAY LIVE 2026",
-      "time": "1st: 4:00pm",
-      "img": "images/f73b81da1d70cfe51a5739f1be32a80c.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/tsubasa-makoto-261123/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-25T00:00:00.000Z",
-    "bluenote": {
-      "artist": "KENNY BARRON TRIO",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/2ff7b104dc100f40ca82e1ada924dc64.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/kenny-barron/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "MAKOTO TSUBASA BIRTHDAY LIVE 2026",
-      "time": "1st: 4:00pm / 2nd: 7:00pm",
-      "img": "images/f73b81da1d70cfe51a5739f1be32a80c.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/tsubasa-makoto-261123/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-26T00:00:00.000Z",
-    "bluenote": {
-      "artist": "TAKUYA KURODA",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/dd7fc27de918c8e03ec282e5cdd8fd53.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/takuya-kuroda/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": null
-  },
-  {
-    "date": "2026-11-27T00:00:00.000Z",
-    "bluenote": {
-      "artist": "TAKUYA KURODA",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/dd7fc27de918c8e03ec282e5cdd8fd53.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/takuya-kuroda/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "YASUDA NARUMI 60th",
-      "time": "1st: 6:00pm / 2nd: 8:30pm",
-      "img": "images/a1c89e6e4a455055eead1e6542ca2435.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/yasuda-narumi-261127/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
-    "date": "2026-11-28T00:00:00.000Z",
-    "bluenote": {
-      "artist": "RHYMESTER AND THE BOOM BAPS \"King of Stage at Blue Note Tokyo 2026\"",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/6c848409a3de1279dab8589ba8581d14.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/rhymester/",
-      "first_seen": "2026-11-02"
-    },
-    "billboard": null,
-    "cotton": {
-      "artist": "YASUDA NARUMI 60th",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/a1c89e6e4a455055eead1e6542ca2435.jpg",
-      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/yasuda-narumi-261127/",
-      "first_seen": "2026-11-02"
-    }
-  },
-  {
     "date": "2026-11-29T00:00:00.000Z",
-    "bluenote": {
-      "artist": "RHYMESTER AND THE BOOM BAPS \"King of Stage at Blue Note Tokyo 2026\"",
-      "time": "1st: 4:30pm / 2nd: 7:30pm",
-      "img": "images/6c848409a3de1279dab8589ba8581d14.jpg",
-      "url": "https://www.bluenote.co.jp/jp/artists/rhymester/",
-      "first_seen": "2026-11-02"
-    },
+    "bluenote": null,
     "billboard": null,
     "cotton": {
       "artist": "PLATINA JAZZ",
@@ -579,11 +93,11 @@
       "first_seen": "2026-11-02"
     },
     "billboard": {
-      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE \"",
+      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
       "time": "17:30 / 20:30",
       "img": "images/43334147d9c3d9707b054248293bbfd7.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-03",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-30"
     },
     "cotton": {
       "artist": "高岡早紀 Birthday Premium Live 2026",
@@ -789,11 +303,11 @@
       "first_seen": "2026-11-02"
     },
     "billboard": {
-      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE \"",
+      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
       "time": "16:00 / 19:00",
       "img": "images/43334147d9c3d9707b054248293bbfd7.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-12",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-30"
     },
     "cotton": {
       "artist": "松本伊代 早見優 SWEET WINTER ～Yesterday Once More～",
@@ -2010,6 +1524,18 @@
     }
   },
   {
+    "date": "2027-02-08T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "松下奈緒 prime nights 2027 -20th anniversary-",
+      "time": "17:30 / 20:30",
+      "img": "images/c0dea656d57b0a651006b1a4d1ac79e2.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-02-08",
+      "first_seen": "2026-11-30"
+    },
+    "cotton": null
+  },
+  {
     "date": "2027-02-09T00:00:00.000Z",
     "bluenote": null,
     "billboard": null,
@@ -2335,6 +1861,186 @@
       "img": "images/0b5c48c7fe069b39169d4d76ef875b0d.jpg",
       "url": "https://www.bluenote.co.jp/jp/artists/chico/",
       "first_seen": "2026-11-26"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-04T00:00:00.000Z",
+    "bluenote": {
+      "artist": "GORO ITO + PAULA MORELENBAUM + JAQUES MORELENBAUM with special guests LISA ONO (3.4 thu.), MIU SAKAMOTO (3.5 fri.)",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/e450c08f9842bb7eafdb2c36d2fc5921.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/goro-ito/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-05T00:00:00.000Z",
+    "bluenote": {
+      "artist": "GORO ITO + PAULA MORELENBAUM + JAQUES MORELENBAUM with special guests LISA ONO (3.4 thu.), MIU SAKAMOTO (3.5 fri.)",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/e450c08f9842bb7eafdb2c36d2fc5921.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/goro-ito/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-06T00:00:00.000Z",
+    "bluenote": {
+      "artist": "MAYA DELILAH",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/bbd01ea49401a81639c67cecc88996b8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-07T00:00:00.000Z",
+    "bluenote": {
+      "artist": "MAYA DELILAH",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/bbd01ea49401a81639c67cecc88996b8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-08T00:00:00.000Z",
+    "bluenote": {
+      "artist": "MAYA DELILAH",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/bbd01ea49401a81639c67cecc88996b8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/maya-delilah/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-11T00:00:00.000Z",
+    "bluenote": {
+      "artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/56e61b8a387e04b71f49b94b34eaf879.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-12T00:00:00.000Z",
+    "bluenote": {
+      "artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/56e61b8a387e04b71f49b94b34eaf879.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-13T00:00:00.000Z",
+    "bluenote": {
+      "artist": "KURT ROSENWINKEL\"COVER ZONE\"",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/56e61b8a387e04b71f49b94b34eaf879.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/kurt-rosenwinkel/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-16T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": null,
+    "cotton": {
+      "artist": "中林薫平オーケストラ",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/b969c3fdc782d0e76a260447d71e9bd3.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/kunpei-nakabayashi-270316/",
+      "first_seen": "2026-11-30"
+    }
+  },
+  {
+    "date": "2027-03-17T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL CHARLAP & RENEE ROSNES",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/14d95368f384fcddb7afc4e05e57546f.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-18T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL CHARLAP & RENEE ROSNES",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/14d95368f384fcddb7afc4e05e57546f.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-19T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL CHARLAP & RENEE ROSNES",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/14d95368f384fcddb7afc4e05e57546f.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-21T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BEN WENDEL : BaRcoDe",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/79b03c4933ab9b6cd6d5da23135282d4.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-22T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BEN WENDEL : BaRcoDe",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/79b03c4933ab9b6cd6d5da23135282d4.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+      "first_seen": "2026-11-30"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-23T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BEN WENDEL : BaRcoDe",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/79b03c4933ab9b6cd6d5da23135282d4.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
+      "first_seen": "2026-11-30"
     },
     "billboard": null,
     "cotton": null
