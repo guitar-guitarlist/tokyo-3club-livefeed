@@ -110,11 +110,15 @@ def fetch_reserve_schedule(reserve_base, label):
         raise RuntimeError(f"{label}: could not determine current month from {res.url}")
     cur_y, cur_m = int(m.group(1)), int(m.group(2))
 
-    # 2. Collect unique event IDs from this month and the next 3 months
+    # 2. Collect unique event IDs from this month and the next 6 months.
+    # The window must reach well beyond the venues' announcement lead time:
+    # with only 4 months, a show announced ~4+ months ahead (e.g. a March
+    # show announced in November) stayed invisible until the window rolled
+    # forward, delaying detection by weeks.
     event_ids = []
     seen = set()
     y, mo = cur_y, cur_m
-    for _ in range(4):
+    for _ in range(7):
         url = f"{reserve_base}/reserve/schedule/move/{y}{mo:02d}/"
         r = requests.get(url, headers=headers, timeout=30)
         r.raise_for_status()
@@ -202,7 +206,7 @@ def fetch_billboard():
         'start_date': today,
         'locations': ['tokyo'],
         'response_type': 1,
-        'days': 90
+        'days': 180
     }
 
     json_data = None
