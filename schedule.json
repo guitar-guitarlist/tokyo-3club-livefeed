@@ -38,13 +38,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "浜田雅功 at Billboard Live TOKYO〜LIVE DEBUT〜",
-      "time": "17:00 / 20:00",
-      "img": "images/d47cb8496d3df5baef602b8cc035eedd.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21790&date=2026-12-01",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "PLATINA JAZZ",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
