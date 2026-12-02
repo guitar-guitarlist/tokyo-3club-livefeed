@@ -1713,7 +1713,13 @@
       "first_seen": "2026-11-19"
     },
     "billboard": null,
-    "cotton": null
+    "cotton": {
+      "artist": "サンプラザ中野くん Style feat. 酒井法子",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/38b41cdf0ad678e4ea041380a6ed7034.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/sunplaza-nakano-kun-270219/",
+      "first_seen": "2026-12-02"
+    }
   },
   {
     "date": "2027-02-20T00:00:00.000Z",
@@ -1725,7 +1731,13 @@
       "first_seen": "2026-11-19"
     },
     "billboard": null,
-    "cotton": null
+    "cotton": {
+      "artist": "GAKU-MC 大人のラップの世界へようこそ ～Reunion 再会～",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/735511e73950c48b4a04a0b501b14bfc.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/gaku-mc-270220/",
+      "first_seen": "2026-12-02"
+    }
   },
   {
     "date": "2027-02-22T00:00:00.000Z",
