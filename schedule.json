@@ -56,13 +56,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/gary-bartz/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "【追加公演】ブギ連 ブギる心〜外伝",
-      "time": "17:30 / 20:30",
-      "img": "images/92b585c6d799ca8579db974b7aefb9d4.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21738&date=2026-12-02",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "PLATINA JAZZ",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -1183,7 +1177,13 @@
   },
   {
     "date": "2027-01-22T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "BOBBY SPARKS II",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/d1c2677739dc471997745b779c0fc5e4.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+      "first_seen": "2026-12-03"
+    },
     "billboard": {
       "artist": "玉井詩織 Billboard Live Tour 2027 「With the music」",
       "time": "18:00 / 21:00",
@@ -1201,7 +1201,13 @@
   },
   {
     "date": "2027-01-23T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "BOBBY SPARKS II",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/d1c2677739dc471997745b779c0fc5e4.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+      "first_seen": "2026-12-03"
+    },
     "billboard": {
       "artist": "EPO エンドレスバレンタイン　With 清水信之＋佐橋佳幸＋GOOD BYE APRIL",
       "time": "15:00 / 18:00",
@@ -1525,7 +1531,13 @@
   },
   {
     "date": "2027-02-09T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "MAKOTO OZONE trio TRiNFiNiTY",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/3f3883bf8d18cdc57deb1b79f993aae8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/makoto-ozone/",
+      "first_seen": "2026-12-03"
+    },
     "billboard": null,
     "cotton": {
       "artist": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
@@ -1537,7 +1549,13 @@
   },
   {
     "date": "2027-02-10T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "MAKOTO OZONE trio TRiNFiNiTY",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/3f3883bf8d18cdc57deb1b79f993aae8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/makoto-ozone/",
+      "first_seen": "2026-12-03"
+    },
     "billboard": null,
     "cotton": {
       "artist": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
@@ -1808,7 +1826,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/chico/",
       "first_seen": "2026-11-26"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "阿部海太郎ライブ HOUSE / SOMEWHERE",
+      "time": "18:00 / 21:00",
+      "img": "images/5bc0abde7647974957041888377e17b7.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21877&date=2027-02-26",
+      "first_seen": "2026-12-03"
+    },
     "cotton": null
   },
   {
@@ -2145,6 +2169,54 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-04-04",
       "first_seen": "2026-12-01"
     },
+    "cotton": null
+  },
+  {
+    "date": "2027-04-08T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4d77e74912bb763985a6ff6bad4a198c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+      "first_seen": "2026-12-03"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-04-09T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4d77e74912bb763985a6ff6bad4a198c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+      "first_seen": "2026-12-03"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-04-10T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/4d77e74912bb763985a6ff6bad4a198c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+      "first_seen": "2026-12-03"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-04-11T00:00:00.000Z",
+    "bluenote": {
+      "artist": "BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus & Dave Weckl",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/4d77e74912bb763985a6ff6bad4a198c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+      "first_seen": "2026-12-03"
+    },
+    "billboard": null,
     "cotton": null
   },
   {
