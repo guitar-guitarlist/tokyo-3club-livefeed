@@ -74,13 +74,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/sai/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
-      "time": "17:30 / 20:30",
-      "img": "images/43334147d9c3d9707b054248293bbfd7.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2026-12-03",
-      "first_seen": "2026-11-30"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "高岡早紀 Birthday Premium Live 2026",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -2144,7 +2138,25 @@
       "url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
       "first_seen": "2026-11-30"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "Pete Roth Trio featuring Bill Bruford",
+      "time": "17:30 / 20:30",
+      "img": "images/6827a8e9e5e02c8899299a39c4a6f222.png",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864&date=2027-03-23",
+      "first_seen": "2026-12-04"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-03-24T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "Pete Roth Trio featuring Bill Bruford",
+      "time": "17:30 / 20:30",
+      "img": "images/6827a8e9e5e02c8899299a39c4a6f222.png",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864&date=2027-03-24",
+      "first_seen": "2026-12-04"
+    },
     "cotton": null
   },
   {
@@ -2192,7 +2204,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
       "first_seen": "2026-12-03"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "織田哲郎 『幻奏夜XI』",
+      "time": "17:30 / 20:30",
+      "img": "images/aa7f57d86ef5bcafd5602d95e7d75242.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21881&date=2027-04-09",
+      "first_seen": "2026-12-04"
+    },
     "cotton": null
   },
   {
@@ -2240,6 +2258,18 @@
       "img": "images/95143b9a88dcb3069f833c752672713b.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21845&date=2027-04-24",
       "first_seen": "2026-12-01"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-12-03T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "NOA Billboard Live 2026 \"GLOW & NOISE\"",
+      "time": "17:30 / 20:30",
+      "img": "images/43334147d9c3d9707b054248293bbfd7.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21752&date=2027-12-03",
+      "first_seen": "2026-12-04"
     },
     "cotton": null
   }
