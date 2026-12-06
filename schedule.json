@@ -110,13 +110,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/soilandpimp-sessions/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "Jeremy Quartus (Nulbarich) Self-Cover Concert \"Been a Minute\" @Billboard Live TOKYO",
-      "time": "16:00 / 19:00",
-      "img": "images/31551e0a1a91f9af85a69395ea157c1e.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
-      "first_seen": "2026-12-03"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "Music and Bullet Ⅱ",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
