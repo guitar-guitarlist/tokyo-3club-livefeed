@@ -1592,7 +1592,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/mari-natsuki-soixante-blues/",
       "first_seen": "2026-11-19"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "ONCE Billboard Live ～Moments2027～",
+      "time": "16:00 / 19:00",
+      "img": "images/734dd4e52d09c0edf847b95073d5c4c6.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21883&date=2027-02-13",
+      "first_seen": "2026-12-06"
+    },
     "cotton": {
       "artist": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
