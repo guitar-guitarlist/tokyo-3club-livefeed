@@ -1514,7 +1514,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/makoto-ozone/",
       "first_seen": "2026-12-03"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "【追加公演】 Stick Men Tony Levin, Pat Mastelotto and Markus Reuter",
+      "time": "17:30 / 20:30",
+      "img": "images/e185db37e0c5ad5d0878656017e0a4e4.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21878&date=2027-02-09",
+      "first_seen": "2026-12-08"
+    },
     "cotton": {
       "artist": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
