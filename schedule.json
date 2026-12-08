@@ -2216,7 +2216,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
       "first_seen": "2026-12-03"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "luv Billboard Live Tour 2027",
+      "time": "16:30 / 19:30",
+      "img": "images/36397b59a26381cc0a2e27afa0c68cc9.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21887&date=2027-04-10",
+      "first_seen": "2026-12-08"
+    },
     "cotton": null
   },
   {
