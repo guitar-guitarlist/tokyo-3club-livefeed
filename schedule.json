@@ -2079,7 +2079,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21813&date=2027-03-18",
       "first_seen": "2026-12-01"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "LIVE＠マキタスポーツ 〜マキタスポーツ×ナイツ〜",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/0b8f4d93c576d0a0f55af3605d6b812f.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/makitasports-270318/",
+      "first_seen": "2026-12-09"
+    }
   },
   {
     "date": "2027-03-19T00:00:00.000Z",
@@ -2146,6 +2152,18 @@
       "first_seen": "2026-12-04"
     },
     "cotton": null
+  },
+  {
+    "date": "2027-03-25T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": null,
+    "cotton": {
+      "artist": "TOMOHIRO MORI TRIO featuring DAN NIMMER & GUILLERMO LOPEZ",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/098c6d70146e3f4216eba4a569fa636e.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/tomohiro-mori-270325/",
+      "first_seen": "2026-12-09"
+    }
   },
   {
     "date": "2027-04-02T00:00:00.000Z",
@@ -2230,6 +2248,18 @@
     },
     "billboard": null,
     "cotton": null
+  },
+  {
+    "date": "2027-04-14T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": null,
+    "cotton": {
+      "artist": "石川綾子 First Live at COTTON CLUB \"TIMELESS\"",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/31f8451ef8a3a4036adeb73ac3baf1de.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ayako-ishikawa-270414/",
+      "first_seen": "2026-12-09"
+    }
   },
   {
     "date": "2027-04-17T00:00:00.000Z",
