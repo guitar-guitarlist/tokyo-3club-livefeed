@@ -182,13 +182,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/rei/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "ISSA Premium Live at Billboard Live 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/a85e91fef18006c1f05017bf05c872eb.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "TADATAKA UNNO TRIO",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -1782,8 +1776,26 @@
     }
   },
   {
+    "date": "2027-02-24T00:00:00.000Z",
+    "bluenote": {
+      "artist": "TERUMASA HINO QUINTET feat. TAKEO MORIYAMA",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/19985e0f543bcf0431822d31ba3331f8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/",
+      "first_seen": "2026-12-10"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
     "date": "2027-02-25T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "TERUMASA HINO QUINTET feat. TAKEO MORIYAMA",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/19985e0f543bcf0431822d31ba3331f8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/",
+      "first_seen": "2026-12-10"
+    },
     "billboard": {
       "artist": "SLOW SHANK TOUR 2027",
       "time": "17:30 / 20:30",
@@ -1885,7 +1897,13 @@
   },
   {
     "date": "2027-03-02T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "JOSCHO STEPHAN TRIO",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4dde069214e1ed53ab8500db84d6b538.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/joscho-stephan/",
+      "first_seen": "2026-12-10"
+    },
     "billboard": {
       "artist": "かつしかトリオ",
       "time": "17:30 / 20:30",
@@ -1893,6 +1911,18 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21794&date=2027-03-02",
       "first_seen": "2026-12-01"
     },
+    "cotton": null
+  },
+  {
+    "date": "2027-03-03T00:00:00.000Z",
+    "bluenote": {
+      "artist": "JOSCHO STEPHAN TRIO",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4dde069214e1ed53ab8500db84d6b538.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/joscho-stephan/",
+      "first_seen": "2026-12-10"
+    },
+    "billboard": null,
     "cotton": null
   },
   {
@@ -2143,7 +2173,13 @@
   },
   {
     "date": "2027-03-24T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "the olllam",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/5d9444848ccd52b8c29a3189165c52a8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+      "first_seen": "2026-12-10"
+    },
     "billboard": {
       "artist": "Pete Roth Trio featuring Bill Bruford",
       "time": "17:30 / 20:30",
@@ -2155,7 +2191,13 @@
   },
   {
     "date": "2027-03-25T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "the olllam",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/5d9444848ccd52b8c29a3189165c52a8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+      "first_seen": "2026-12-10"
+    },
     "billboard": null,
     "cotton": {
       "artist": "TOMOHIRO MORI TRIO featuring DAN NIMMER & GUILLERMO LOPEZ",
@@ -2164,6 +2206,18 @@
       "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/tomohiro-mori-270325/",
       "first_seen": "2026-12-09"
     }
+  },
+  {
+    "date": "2027-03-26T00:00:00.000Z",
+    "bluenote": {
+      "artist": "the olllam",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/5d9444848ccd52b8c29a3189165c52a8.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
+      "first_seen": "2026-12-10"
+    },
+    "billboard": null,
+    "cotton": null
   },
   {
     "date": "2027-04-02T00:00:00.000Z",
@@ -2282,18 +2336,6 @@
       "img": "images/95143b9a88dcb3069f833c752672713b.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21845&date=2027-04-24",
       "first_seen": "2026-12-01"
-    },
-    "cotton": null
-  },
-  {
-    "date": "2027-12-08T00:00:00.000Z",
-    "bluenote": null,
-    "billboard": {
-      "artist": "ISSA Premium Live at Billboard Live 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/a85e91fef18006c1f05017bf05c872eb.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2027-12-08",
-      "first_seen": "2026-12-09"
     },
     "cotton": null
   }
