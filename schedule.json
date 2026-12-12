@@ -218,13 +218,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/tank-and-the-bangas/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "BENI \"THE SHOW\" 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/3a8c879531b33922761945da6a73b774.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "KAZUKI KATO TREASURE BOX 2026 - MAN TO MAN3 -",
       "time": "1st: 3:30pm / 2nd: 6:30pm",
