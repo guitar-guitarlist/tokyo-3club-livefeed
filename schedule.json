@@ -254,13 +254,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/tank-and-the-bangas/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "今井美樹 Billboard Live 2026",
-      "time": "16:00 / 19:00",
-      "img": "images/9cc00544e97f54e832bc9f43ebf1c12c.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21692&date=2026-12-13",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY & BRIAN BLADE",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
@@ -1706,7 +1700,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/ivan-lins/",
       "first_seen": "2026-11-19"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "江﨑文武 AYATAKE EZAKI ELECTRONICS SET URBAN STRUCTURE",
+      "time": "16:30 / 19:30",
+      "img": "images/f52651792e09cd96b1c0e87946be020f.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21898&date=2027-02-20",
+      "first_seen": "2026-12-14"
+    },
     "cotton": {
       "artist": "GAKU-MC 大人のラップの世界へようこそ ～Reunion 再会～",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
