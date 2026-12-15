@@ -272,13 +272,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/domi-jd-beck/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "Marihiko Hara Trio",
-      "time": "17:30 / 20:30",
-      "img": "images/87afda5eeae3d31bcc26bacf4ddd736d.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY & BRIAN BLADE",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -986,7 +980,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/incognito/",
       "first_seen": "2026-11-02"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "OAU New Acoustic New Year 2027",
+      "time": "16:30 / 19:30",
+      "img": "images/adefb83f5971bbb20d49670987081b3e.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21904&date=2027-01-16",
+      "first_seen": "2026-12-15"
+    },
     "cotton": {
       "artist": "NEW YORK VOICES Farewell Tour 2027",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
