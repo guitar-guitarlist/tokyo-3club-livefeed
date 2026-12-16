@@ -1461,7 +1461,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-02-08",
       "first_seen": "2026-11-30"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "TOKO FURUUCHI with Piano Trio",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/ad63c3594105348e7c3417490a933e6b.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/toko-furuuchi-270208/",
+      "first_seen": "2026-12-16"
+    }
   },
   {
     "date": "2027-02-09T00:00:00.000Z",
@@ -2157,7 +2163,13 @@
       "first_seen": "2026-11-30"
     },
     "billboard": null,
-    "cotton": null
+    "cotton": {
+      "artist": "EKEP NKWELLE",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/ec66fdf34f8f5beabc2052a37c5e608e.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ekep-nkwelle-270322/",
+      "first_seen": "2026-12-16"
+    }
   },
   {
     "date": "2027-03-23T00:00:00.000Z",
@@ -2175,7 +2187,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864&date=2027-03-23",
       "first_seen": "2026-12-04"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "EKEP NKWELLE",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/ec66fdf34f8f5beabc2052a37c5e608e.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ekep-nkwelle-270322/",
+      "first_seen": "2026-12-16"
+    }
   },
   {
     "date": "2027-03-24T00:00:00.000Z",
@@ -2258,7 +2276,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
       "first_seen": "2026-12-03"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "大貫妙子＆山弦",
+      "time": "17:30 / 20:30",
+      "img": "images/35690a1432e1319581022674abf0bd39.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21902&date=2027-04-08",
+      "first_seen": "2026-12-16"
+    },
     "cotton": null
   },
   {
