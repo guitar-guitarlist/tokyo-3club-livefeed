@@ -308,13 +308,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/nettai-jazz-gakudan/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "藤井尚之 TOUR 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/72bd8c58695068c30fe3bee0c250a262.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21596&date=2026-12-16",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "松原健之 クリスマスディナーショー2026",
       "time": "1st: 2:30pm / 2nd: 5:45pm",
