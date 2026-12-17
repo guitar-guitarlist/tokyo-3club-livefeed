@@ -1716,8 +1716,26 @@
     }
   },
   {
+    "date": "2027-02-21T00:00:00.000Z",
+    "bluenote": {
+      "artist": "RON CARTER FOURSIGHT QUARTET",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/3a086c0c885ae7123ca549f3f209ef0e.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/ron-carter/",
+      "first_seen": "2026-12-17"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
     "date": "2027-02-22T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "RON CARTER FOURSIGHT QUARTET",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/3a086c0c885ae7123ca549f3f209ef0e.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/ron-carter/",
+      "first_seen": "2026-12-17"
+    },
     "billboard": {
       "artist": "「The Night Flight 2027」 八神純子＆後藤次利 featuring 今剛、林立夫、佐藤準",
       "time": "17:30 / 20:30",
@@ -2250,6 +2268,18 @@
     "cotton": null
   },
   {
+    "date": "2027-04-01T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "Billboard Live TOKYO 2027 FLYING KIDS ～Special Flight to ROPPONGI",
+      "time": "17:30 / 20:30",
+      "img": "images/d45ba1e4cd483fdf41f1def60e5d5381.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21911&date=2027-04-01",
+      "first_seen": "2026-12-17"
+    },
+    "cotton": null
+  },
+  {
     "date": "2027-04-02T00:00:00.000Z",
     "bluenote": null,
     "billboard": {
@@ -2372,6 +2402,18 @@
       "img": "images/95143b9a88dcb3069f833c752672713b.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21845&date=2027-04-24",
       "first_seen": "2026-12-01"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-04-26T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "Mai Anna",
+      "time": "17:30 / 20:30",
+      "img": "images/7f3197fc81d5a0a6ac091b59c9b3e5df.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21889&date=2027-04-26",
+      "first_seen": "2026-12-17"
     },
     "cotton": null
   },
