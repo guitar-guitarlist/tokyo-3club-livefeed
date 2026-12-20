@@ -362,13 +362,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/akiko-wada/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "Billboard Live presents The Stylistics Japan Tour 2026",
-      "time": "16:00 / 19:00",
-      "img": "images/795163169424ee9c18873eb9e9554505.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "JASON MORAN plays DUKE ELLINGTON",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
@@ -2426,6 +2420,18 @@
       "img": "images/0df02e8ee5c8d5c04502f58ed2b07c50.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-02",
       "first_seen": "2026-12-11"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-12-19T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "Billboard Live presents The Stylistics Japan Tour 2026",
+      "time": "16:00 / 19:00",
+      "img": "images/795163169424ee9c18873eb9e9554505.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2027-12-19",
+      "first_seen": "2026-12-20"
     },
     "cotton": null
   }
