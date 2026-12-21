@@ -380,13 +380,7 @@
       "url": "http://www.bluenote.co.jp/jp/artists/kaneko-ayano/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "iri 10th Anniversary LIVE “after party” AT BILLBOARD LIVE TOKYO",
-      "time": "16:30 / 19:30",
-      "img": "images/4711c299e0d89f9179401ccaf5bafca5.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "Salyu × Strings A Christmas Evening of Light",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
