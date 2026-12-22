@@ -398,13 +398,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/holly-cole/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "Billboard Live presents The Stylistics Japan Tour 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/795163169424ee9c18873eb9e9554505.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "COREY KING \"Change the Wind\"",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -2216,7 +2210,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
       "first_seen": "2026-12-10"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "野宮真貴 デビュー45周年ライブツアー Miss Maki Nomiya sings at 45rpm",
+      "time": "17:30 / 20:30",
+      "img": "images/2153c1045e50ef48f24c683c2c70d71b.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-25",
+      "first_seen": "2026-12-22"
+    },
     "cotton": {
       "artist": "TOMOHIRO MORI TRIO featuring DAN NIMMER & GUILLERMO LOPEZ",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -2234,7 +2234,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
       "first_seen": "2026-12-10"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "野宮真貴 デビュー45周年ライブツアー Miss Maki Nomiya sings at 45rpm",
+      "time": "17:30 / 20:30",
+      "img": "images/2153c1045e50ef48f24c683c2c70d71b.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-26",
+      "first_seen": "2026-12-22"
+    },
     "cotton": null
   },
   {
@@ -2432,6 +2438,18 @@
       "img": "images/795163169424ee9c18873eb9e9554505.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2027-12-19",
       "first_seen": "2026-12-20"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-12-21T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "Billboard Live presents The Stylistics Japan Tour 2026",
+      "time": "17:30 / 20:30",
+      "img": "images/795163169424ee9c18873eb9e9554505.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2027-12-21",
+      "first_seen": "2026-12-22"
     },
     "cotton": null
   }
