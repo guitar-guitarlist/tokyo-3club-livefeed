@@ -848,7 +848,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
       "first_seen": "2026-11-02"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "【振替公演】CRAZY KEN BAND Billboard Live TOUR 2026 ビルボードライブ東京のクレイジーケンバンド",
+      "time": "17:30 / 20:30",
+      "img": "images/cc01a64cbab67a8047e35b5279f71805.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21929&date=2027-01-12",
+      "first_seen": "2026-12-22"
+    },
     "cotton": {
       "artist": "古舘と客人と vol.43 古舘伊知郎 西加奈子",
       "time": "1st: 8:00pm",
@@ -2126,7 +2132,13 @@
       "url": "https://www.bluenote.co.jp/jp/artists/bill-charlap/",
       "first_seen": "2026-11-30"
     },
-    "billboard": null,
+    "billboard": {
+      "artist": "FIVE NEW OLD Current Location Concert -Billboard Live 2027-",
+      "time": "17:30 / 20:30",
+      "img": "images/8d62187948c466b1dd2c9d63604af010.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21919&date=2027-03-19",
+      "first_seen": "2026-12-22"
+    },
     "cotton": null
   },
   {
