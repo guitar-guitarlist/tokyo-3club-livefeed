@@ -1803,7 +1803,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21877&date=2027-02-26",
       "first_seen": "2026-12-03"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "古舘と客人と vol.44 古舘伊知郎 中島歩",
+      "time": "1st: 8:00pm",
+      "img": "images/0c483f42eb1215a243b1dd10a52df2b6.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/ichiro-furutachi-270226/",
+      "first_seen": "2026-12-23"
+    }
   },
   {
     "date": "2027-02-27T00:00:00.000Z",
@@ -2037,7 +2043,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21851&date=2027-03-13",
       "first_seen": "2026-12-14"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "K The Next Note",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/8049a7a02f612ad0d6fe93772e628ded.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/k-270313/",
+      "first_seen": "2026-12-23"
+    }
   },
   {
     "date": "2027-03-15T00:00:00.000Z",
@@ -2216,13 +2228,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
       "first_seen": "2026-12-10"
     },
-    "billboard": {
-      "artist": "野宮真貴 デビュー45周年ライブツアー Miss Maki Nomiya sings at 45rpm",
-      "time": "17:30 / 20:30",
-      "img": "images/2153c1045e50ef48f24c683c2c70d71b.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-25",
-      "first_seen": "2026-12-22"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "TOMOHIRO MORI TRIO featuring DAN NIMMER & GUILLERMO LOPEZ",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
@@ -2240,13 +2246,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/the-olllam/",
       "first_seen": "2026-12-10"
     },
-    "billboard": {
-      "artist": "野宮真貴 デビュー45周年ライブツアー Miss Maki Nomiya sings at 45rpm",
-      "time": "17:30 / 20:30",
-      "img": "images/2153c1045e50ef48f24c683c2c70d71b.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-26",
-      "first_seen": "2026-12-22"
-    },
+    "billboard": null,
     "cotton": null
   },
   {
@@ -2434,5 +2434,29 @@
       "first_seen": "2026-12-11"
     },
     "cotton": null
+  },
+  {
+    "date": "2027-05-20T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": null,
+    "cotton": {
+      "artist": "NUBIYAN TWIST",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4fbf06764a3ba755a13135c78ffea560.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nubiyan-twist-270520/",
+      "first_seen": "2026-12-23"
+    }
+  },
+  {
+    "date": "2027-05-21T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": null,
+    "cotton": {
+      "artist": "NUBIYAN TWIST",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/4fbf06764a3ba755a13135c78ffea560.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nubiyan-twist-270520/",
+      "first_seen": "2026-12-23"
+    }
   }
 ]
