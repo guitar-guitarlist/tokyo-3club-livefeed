@@ -1399,7 +1399,13 @@
   },
   {
     "date": "2027-02-07T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "WONK LIVE at Blue Note Tokyo 2027",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/ca4e5c2c7f88854fbd1af22e4430f8af.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/wonk/",
+      "first_seen": "2026-12-24"
+    },
     "billboard": null,
     "cotton": {
       "artist": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
@@ -1411,7 +1417,13 @@
   },
   {
     "date": "2027-02-08T00:00:00.000Z",
-    "bluenote": null,
+    "bluenote": {
+      "artist": "WONK LIVE at Blue Note Tokyo 2027",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/ca4e5c2c7f88854fbd1af22e4430f8af.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/wonk/",
+      "first_seen": "2026-12-24"
+    },
     "billboard": {
       "artist": "松下奈緒 prime nights 2027 -20th anniversary-",
       "time": "17:30 / 20:30",
@@ -1755,7 +1767,13 @@
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21907&date=2027-02-24",
       "first_seen": "2026-12-16"
     },
-    "cotton": null
+    "cotton": {
+      "artist": "ALLEN HINDS Allen Hinds & Tokyo Urban Soul - Live at COTTON CLUB -",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/84792440c69a6c48a6bf2f1d8e7fb186.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/allenhinds-270224/",
+      "first_seen": "2026-12-24"
+    }
   },
   {
     "date": "2027-02-25T00:00:00.000Z",
@@ -2142,6 +2160,18 @@
     "cotton": null
   },
   {
+    "date": "2027-03-20T00:00:00.000Z",
+    "bluenote": {
+      "artist": "KENTO TSUBOSAKA TRIO - Lines",
+      "time": "1st: 4:30pm / 2nd: 7:30pm",
+      "img": "images/98d563e238cf7e27f5403be6f8be68fd.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/kento-tsubosaka/",
+      "first_seen": "2026-12-24"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
     "date": "2027-03-21T00:00:00.000Z",
     "bluenote": {
       "artist": "BEN WENDEL : BaRcoDe",
@@ -2150,8 +2180,20 @@
       "url": "https://www.bluenote.co.jp/jp/artists/ben-wendel/",
       "first_seen": "2026-11-30"
     },
-    "billboard": null,
-    "cotton": null
+    "billboard": {
+      "artist": "Billboard Live presents VK Blanka Power Trio",
+      "time": "16:00 / 19:00",
+      "img": "images/37e82f0d7f7ec108ebd73f77d8c94f94.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21925&date=2027-03-21",
+      "first_seen": "2026-12-24"
+    },
+    "cotton": {
+      "artist": "東山義久 Sparkling Ying ～Birthday 2027～ ー春の盛りに爛漫の宴ー",
+      "time": "1st: 3:30pm / 2nd: 6:30pm",
+      "img": "images/d5d0c26a92789e4b75ff3609b3350af4.jpg",
+      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/yoshihisa-higashiyama-270321/",
+      "first_seen": "2026-12-24"
+    }
   },
   {
     "date": "2027-03-22T00:00:00.000Z",
@@ -2414,6 +2456,18 @@
       "img": "images/7f3197fc81d5a0a6ac091b59c9b3e5df.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21889&date=2027-04-26",
       "first_seen": "2026-12-17"
+    },
+    "cotton": null
+  },
+  {
+    "date": "2027-04-28T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "松岡直也 生誕90年祭 “Forever in Our Hearts” The Music of NAOYA MATSUOKA & WESING",
+      "time": "17:30 / 20:30",
+      "img": "images/373112f45c38e353634fd7d8a96f2f8c.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21932&date=2027-04-28",
+      "first_seen": "2026-12-24"
     },
     "cotton": null
   },
