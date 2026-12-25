@@ -1998,6 +1998,36 @@
     "cotton": null
   },
   {
+    "date": "2027-03-09T00:00:00.000Z",
+    "bluenote": {
+      "artist": "THE KINASHI NORITAKE",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/77235d9a6f87d09d077887cca38ede7c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/noritake-kinashi/",
+      "first_seen": "2026-12-25"
+    },
+    "billboard": null,
+    "cotton": null
+  },
+  {
+    "date": "2027-03-10T00:00:00.000Z",
+    "bluenote": {
+      "artist": "THE KINASHI NORITAKE",
+      "time": "1st: 6:00pm / 2nd: 8:30pm",
+      "img": "images/77235d9a6f87d09d077887cca38ede7c.jpg",
+      "url": "https://www.bluenote.co.jp/jp/artists/noritake-kinashi/",
+      "first_seen": "2026-12-25"
+    },
+    "billboard": {
+      "artist": "Answer to Remember ビルボードライブツアー2027 “いよいよ新作⁉もうちと待っててワッツアップ！”",
+      "time": "18:00 / 21:00",
+      "img": "images/39a6dea2ef3f495329aeaf660a6bc801.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936&date=2027-03-10",
+      "first_seen": "2026-12-25"
+    },
+    "cotton": null
+  },
+  {
     "date": "2027-03-11T00:00:00.000Z",
     "bluenote": {
       "artist": "KURT ROSENWINKEL\"COVER ZONE\"",
