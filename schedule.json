@@ -488,13 +488,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/emmet-cohen/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "s**t kingz",
-      "time": "16:00 / 19:00",
-      "img": "images/b96105843c10c6ffe060640c17b78f1d.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "山中千尋トリオ バースデイ・スペシャル・ライヴ 2026",
       "time": "1st: 4:30pm / 2nd: 7:30pm",
@@ -2536,5 +2530,17 @@
       "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/nubiyan-twist-270520/",
       "first_seen": "2026-12-23"
     }
+  },
+  {
+    "date": "2027-12-26T00:00:00.000Z",
+    "bluenote": null,
+    "billboard": {
+      "artist": "s**t kingz",
+      "time": "16:00 / 19:00",
+      "img": "images/b96105843c10c6ffe060640c17b78f1d.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2027-12-26",
+      "first_seen": "2026-12-27"
+    },
+    "cotton": null
   }
 ]
