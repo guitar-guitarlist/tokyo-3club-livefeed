@@ -524,13 +524,7 @@
       "url": "https://www.bluenote.co.jp/jp/artists/hiromi-uehara/",
       "first_seen": "2026-11-02"
     },
-    "billboard": {
-      "artist": "PUSHIM YEAR END PREMIUM LIVE 2026",
-      "time": "17:30 / 20:30",
-      "img": "images/68a5de6fb24bea54f5b57e87844dc773.jpg",
-      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21741&date=2026-12-28",
-      "first_seen": "2026-11-02"
-    },
+    "billboard": null,
     "cotton": {
       "artist": "MATT BIANCO",
       "time": "1st: 6:00pm / 2nd: 8:30pm",
